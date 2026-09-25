@@ -1,6 +1,6 @@
-#include <iostream>
+ #include <iostream>
 using namespace std;
-int main4()
+int main()
 {
     int A[10],n=10;
     int key;
