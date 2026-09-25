@@ -1,24 +1,32 @@
  #include <iostream>
 using namespace std;
+
+const int ARRAY_SIZE = 10;
+
 int main()
 {
-    int A[10],n=10;
+    int A[ARRAY_SIZE];
     int key;
-    cout<<"enter a number";
-    for(int i=0;i<n;i++)
+    
+    cout << "Enter " << ARRAY_SIZE << " numbers:\n";
+    for(int i = 0; i < ARRAY_SIZE; i++)
     {
-cin>>A[i];
+        cout << "Enter number " << (i + 1) << ": ";
+        cin >> A[i];
     }
-    cout<<"enter key";
-    cin>>key;
- for(int i=0;i<n;i++)
- {
-    if(key==A[i])
+    
+    cout << "\nEnter key to search: ";
+    cin >> key;
+    
+    for(int i = 0; i < ARRAY_SIZE; i++)
     {
-        cout<<"key found at"<<i;
-        return 0;
-      }
- }
- cout<<"key not found";
- return 0;
+        if(key == A[i])
+        {
+            cout << "Key found at index: " << i << "\n";
+            return 0;
+        }
+    }
+    
+    cout << "Key not found\n";
+    return 0;
 }
